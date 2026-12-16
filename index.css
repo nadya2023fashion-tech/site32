@@ -1,0 +1,28 @@
+ol {
+    width: 30%;
+}
+
+.pink {
+    background-color: rgb(240, 172, 183);
+    color: rgb(219, 87, 109);
+}
+
+.green {
+    background-color: rgb(158, 247, 158);
+    color: rgb(41, 221, 41);
+}
+
+.blue {
+    background-color: rgb(131, 131, 247);
+    color: rgb(39, 39, 224);
+}
+
+.yellow {
+    background-color: rgb(236, 236, 137);
+    color: yellow;
+}
+
+.purpul {
+    background-color: rgb(198, 149, 243);
+    color: blueviolet;
+}
